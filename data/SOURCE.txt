@@ -1,0 +1,1 @@
+yfinance (real, auto-adjusted)

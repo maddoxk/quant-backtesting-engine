@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+statsmodels>=0.14
+pytest>=7.4
+# Optional: only needed to re-seed data via fetch_data.py (engine runs offline).
+yfinance>=0.2.40

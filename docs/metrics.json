@@ -1,0 +1,67 @@
+{
+  "generated": "2026-06-28T03:59:18.449699Z",
+  "data_source": "yfinance (real, auto-adjusted)",
+  "period": [
+    "2014-01-02",
+    "2024-12-30"
+  ],
+  "trading_days": 2767,
+  "cost_bps": 1.0,
+  "slippage_bps": 1.0,
+  "strategies": {
+    "MA Crossover": {
+      "CAGR": 0.1842876350197662,
+      "Annual Volatility": 0.17081975825221626,
+      "Sharpe": 1.0759624277214372,
+      "Sortino": 0.9863489600030853,
+      "Max Drawdown": -0.29097836701402335,
+      "Calmar": 0.6333379244336905,
+      "Best Day": 0.10137100150991762,
+      "Worst Day": -0.0970581116864154,
+      "Win Rate": 0.5240332490061438,
+      "Total Return": 5.405774699631089,
+      "Avg Daily Turnover": 0.014885183081785889,
+      "Total Cost Drag": 0.008237460317460314
+    },
+    "Cross-Sectional Momentum": {
+      "CAGR": 0.007288291023214377,
+      "Annual Volatility": 0.21312121386526217,
+      "Sharpe": 0.14117041164324876,
+      "Sortino": 0.12738357445359189,
+      "Max Drawdown": -0.49263107096730097,
+      "Calmar": 0.014794623101834653,
+      "Best Day": 0.0937879305612225,
+      "Worst Day": -0.1398342306101907,
+      "Win Rate": 0.45681243223707985,
+      "Total Return": 0.08300152164022356,
+      "Avg Daily Turnover": 0.026502830984218767,
+      "Total Cost Drag": 0.014666666666666668
+    },
+    "Mean Reversion": {
+      "CAGR": -0.04980406402573989,
+      "Annual Volatility": 0.16367862878080336,
+      "Sharpe": -0.23016704017988662,
+      "Sortino": -0.23079869887990606,
+      "Max Drawdown": -0.5046096706961318,
+      "Calmar": -0.09869819569060763,
+      "Best Day": 0.09373949683821033,
+      "Worst Day": -0.087450996973652,
+      "Win Rate": 0.4792193711601012,
+      "Total Return": -0.429329964462967,
+      "Avg Daily Turnover": 0.610064626979066,
+      "Total Cost Drag": 0.3376097645702152
+    }
+  },
+  "benchmark_spy": {
+    "CAGR": 0.13201935646124618,
+    "Annual Volatility": 0.17132431533052167,
+    "Sharpe": 0.8099774094241993,
+    "Sortino": 0.7566137864400303,
+    "Max Drawdown": -0.33717265964796717,
+    "Calmar": 0.3915482251707004,
+    "Best Day": 0.09060312810056415,
+    "Worst Day": -0.10942382866826106,
+    "Win Rate": 0.5500542103361041,
+    "Total Return": 2.902328749746707
+  }
+}
